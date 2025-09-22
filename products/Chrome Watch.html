@@ -1,0 +1,900 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+
+    <!-- link bs icon  -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+
+    <!-- bs link  -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+      crossorigin="anonymous"
+    ></script>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr"
+      crossorigin="anonymous"
+    />
+
+    <!-- swiper slider  -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <!-- sweetalert2  -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <!-- css  -->
+    <link rel="stylesheet" href="../css/css.css" />
+  </head>
+  <body>
+    <!-- header start -->
+    <div class="container-fluid headerContainer">
+      <div class="container header py-lg-5 py-3">
+        <!-- menu icon start -->
+        <div class="containerHambugerMenu">
+          <div class="iconMenu"><i class="bi bi-list"></i></div>
+        </div>
+        <!-- menu icon end -->
+
+        <!-- container left start  -->
+        <div class="containerLeft">
+          <div class="cotnainerImg">
+            <img
+              src="https://xtratheme.com/elementor/gadgets/wp-content/uploads/sites/108/2023/04/logo.png"
+              alt="nav-brand"
+              class="nav-brand"
+            />
+          </div>
+        </div>
+        <!-- cotnainer left end -->
+
+        <!-- container right start  -->
+        <div class="containerRight">
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a href="../index.html" class="nav-link">Home</a>
+            </li>
+            <li class="nav-item">
+              <a href="" class="nav-link">Shop</a>
+
+              <!-- container hoverLink start  -->
+              <div class="containerHoverLink hoverLinkActive shadow-lg">
+                <div class="gridHover container">
+                  <div class="containerItemHover">
+                    <h4 class="hoverTitle">Shop by Brand</h4>
+                    <div class="hoverItem">
+                      <a href="#"><i class="bi bi-caret-left"></i> Apple</a>
+                      <a href="#"><i class="bi bi-caret-left"></i> Sony</a>
+                      <a href="#"><i class="bi bi-caret-left"></i> Samsung</a>
+                      <a href="#"><i class="bi bi-caret-left"></i> Canon</a>
+                      <a href="#"><i class="bi bi-caret-left"></i> Huawei</a>
+                    </div>
+                  </div>
+                  <div class="containerItemHover">
+                    <h4 class="hoverTitle">Shop by Price</h4>
+                    <div class="hoverItem">
+                      <a href="#">Under $50</a>
+                      <a href="#">$50 - $100</a>
+                      <a href="#">$100 - $200</a>
+                      <a href="#">$200 - $500</a>
+                      <a href="#">Over $500</a>
+                    </div>
+                  </div>
+                  <div class="containerItemHover">
+                    <h4 class="hoverTitle">Categories</h4>
+                    <div class="hoverItem">
+                      <a href="#"
+                        ><i class="bi bi-caret-left"></i> Headphones</a
+                      >
+                      <a href="#"
+                        ><i class="bi bi-caret-left"></i> Smart Phones</a
+                      >
+                      <a href="#"><i class="bi bi-caret-left"></i> Laptops</a>
+                      <a href="#"
+                        ><i class="bi bi-caret-left"></i> Smart Watches</a
+                      >
+                      <a href="#"><i class="bi bi-caret-left"></i> Tablets</a>
+                    </div>
+                  </div>
+                  <div class="containerItemHover">
+                    <h4 class="hoverTitle">Shop by Color</h4>
+                    <div class="hoverItem">
+                      <a href="#"><i class="colorHOver black"></i> Black</a>
+                      <a href="#"><i class="colorHOver silver"></i> Silver</a>
+                      <a href="#"><i class="colorHOver white"></i> White</a>
+                      <a href="#"><i class="colorHOver red"></i> Red</a>
+                      <a href="#"><i class="colorHOver blue"></i> Blue</a>
+                    </div>
+                  </div>
+                  <div class="containerItemHover">
+                    <h4 class="hoverTitle">Shop by Brand</h4>
+                    <div class="hoverItem">
+                      <a href="#"><i class="bi bi-caret-left"></i> Her</a>
+                      <a href="#"><i class="bi bi-caret-left"></i> Him</a>
+                      <a href="#"><i class="bi bi-caret-left"></i> Gifts</a>
+                    </div>
+                  </div>
+                  <div class="containerItemHover">
+                    <h4 class="hoverTitle" style="color: transparent">
+                      Shop by Brand
+                    </h4>
+                    <img
+                      src="https://xtratheme.com/elementor/gadgets/wp-content/uploads/sites/108/2023/05/banner2-1.jpg"
+                      alt=""
+                    />
+                  </div>
+                </div>
+              </div>
+              <!-- container hoverLink end  -->
+            </li>
+            <li class="nav-item">
+              <a href="" class="nav-link">Categories</a>
+              <!-- container hoverLink start  -->
+              <div class="containerHoverLink hoverLinkActive shadow-lg bg">
+                <div class="gridHover gridHoverChild2 container">
+                  <div class="containerItemHover">
+                    <div class="containerCatgoties">
+                      <div class="imgCategories">
+                        <img
+                          src="https://xtratheme.com/elementor/gadgets/wp-content/uploads/sites/108/2023/05/icon6-1.png"
+                          alt=""
+                        />
+                      </div>
+                      <h4 class="categoriesTitle">Smart Watches</h4>
+                      <button>Explore Now</button>
+                    </div>
+                  </div>
+                  <div class="containerItemHover">
+                    <div class="containerCatgoties">
+                      <div class="imgCategories">
+                        <img
+                          src="https://xtratheme.com/elementor/gadgets/wp-content/uploads/sites/108/2023/05/icon2-1.png"
+                          alt=""
+                        />
+                      </div>
+                      <h4 class="categoriesTitle">Headphones</h4>
+                      <button>Explore Now</button>
+                    </div>
+                  </div>
+                  <div class="containerItemHover">
+                    <div class="containerCatgoties">
+                      <div class="imgCategories">
+                        <img
+                          src="https://xtratheme.com/elementor/gadgets/wp-content/uploads/sites/108/2023/05/icon1-1.png"
+                          alt=""
+                        />
+                      </div>
+                      <h4 class="categoriesTitle">Smart Phones</h4>
+                      <button>Explore Now</button>
+                    </div>
+                  </div>
+                  <div class="containerItemHover">
+                    <div class="containerCatgoties">
+                      <div class="imgCategories">
+                        <img
+                          src="https://xtratheme.com/elementor/gadgets/wp-content/uploads/sites/108/2023/05/icon3-1.png"
+                          alt=""
+                        />
+                      </div>
+                      <h4 class="categoriesTitle">Laptops</h4>
+                      <button>Explore Now</button>
+                    </div>
+                  </div>
+                  <div class="containerItemHover">
+                    <div class="containerCatgoties">
+                      <div class="imgCategories">
+                        <img
+                          src="https://xtratheme.com/elementor/gadgets/wp-content/uploads/sites/108/2023/05/icon5-1.png"
+                          alt=""
+                        />
+                      </div>
+                      <h4 class="categoriesTitle">Gaming Console</h4>
+                      <button>Explore Now</button>
+                    </div>
+                  </div>
+                  <div class="containerItemHover">
+                    <div class="containerCatgoties">
+                      <div class="imgCategories">
+                        <img
+                          src="https://xtratheme.com/elementor/gadgets/wp-content/uploads/sites/108/2023/05/icon4-1.png"
+                          alt=""
+                        />
+                      </div>
+                      <h4 class="categoriesTitle">Tablets</h4>
+                      <button>Explore Now</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!-- container hoverLink end  -->
+            </li>
+            <li class="nav-item">
+              <a href="" class="nav-link">Quick find</a>
+              <!-- container hoverLink start  -->
+              <div class="containerHoverLink shadow-lg quickFind">
+                <div class="gridHover container quickFind">
+                  <div class="containerItemHover">
+                    <h4 class="hoverTitle">Categories</h4>
+                    <div class="hoverItem">
+                      <a href="#">Smart Watches</a>
+                      <a href="#">Smart Phones</a>
+                      <a href="#">Tablets</a>
+                      <a href="#">Headphones</a>
+                      <a href="#">Custom</a>
+                      <a href="#">more</a>
+                    </div>
+                  </div>
+                  <div class="containerItemHover">
+                    <h4 class="hoverTitle">Tags</h4>
+                    <div class="hoverItem">
+                      <a href="#">5G</a>
+                      <a href="#">Wifi</a>
+                      <a href="#">Game</a>
+                      <a href="#">Combo</a>
+                      <a href="#">Silver</a>
+                      <a href="#">White</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!-- container hoverLink end  -->
+            </li>
+            <li class="nav-item">
+              <a href="" class="nav-link">Page</a>
+              <!-- container hoverLink start  -->
+              <div class="containerHoverLink shadow-lg quickFind page">
+                <div class="gridHover container quickFind page">
+                  <div class="containerItemHover">
+                    <ul class="hoverItem navbar-nav">
+                      <li class="nav-item">
+                        <a href="#" class="nav-link">Blog</a>
+                      </li>
+                      <li class="nav-item">
+                        <a href="#" class="nav-link">About</a>
+                      </li>
+                      <li class="nav-item">
+                        <a href="#" class="nav-link">FAQ</a>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+              <!-- container hoverLink end  -->
+            </li>
+          </ul>
+          <div class="containerSearch">
+            <form class="searchProduct">
+              <input
+              type="search"
+              class="form-control form-control-lg search rounded-5 w-100"
+              placeholder="Search" required name="search"
+            />
+            </form>
+
+            <script>
+              document.querySelector(".searchProduct").addEventListener('submit', (e) => {
+                e.preventDefault();
+                const searchItem = e.target.querySelector('input').value;
+                fetch(`http://localhost:3000/searchProduct?searchItem=${searchItem}`)
+                .then(async res => {
+                  const message = await res.json(); 
+                  if(res.ok){
+                    window.location.href = `${message}.html`;
+                  }else{
+                    window.location.href = "../page/Notfound.html";
+                  }
+                })
+              })
+            </script>
+          </div>
+          <div class="containerShopping d-flex gap-4">
+            <a href="../page/" class="containerBag containerInsp nav-link">
+              <i class="bi bi-bag"></i>
+              <span class="count">0</span>
+            </a>
+            <a href="../page/wishlist.html" class="containerInsp nav-link">
+              <i class="bi bi-heart"></i>
+              <span class="countWishlist">0</span>
+            </a>
+          </div>
+        </div>
+        <!-- container right end  -->
+
+        <!-- containerShopping media start  -->
+        <div class="shoppingMedia">
+          <a href="../page/cart.html" class="iconShopping nav-link">
+            <i class="bi bi-cart3"></i>
+            <span class="count">0</span>
+          </a>
+          <a href="../page/wishlist.html" class="iconShopping nav-link">
+            <i class="bi bi-heart"></i>
+            <span class="countWishlist">0</span>
+          </a>
+        </div>
+        <!-- containerShopping media end  -->
+      </div>
+    </div>
+    <!-- header end -->
+
+    <!-- overlay menu start  -->
+    <div class="overlayMenu"></div>
+    <!-- overlay menu end  -->
+
+    <!-- nav media start -->
+    <div class="navMedia">
+      <ul class="navbar-nav nav-media">
+        <li class="nav-item">
+          <a href="../index.html" class="nav-link">Home</a>
+        </li>
+        <li class="nav-item"><a href="index.html" class="nav-link">Shop</a></li>
+        <li
+          class="nav-item"
+          data-bs-toggle="collapse"
+          data-bs-target="#collapse"
+        >
+          <a href="#" class="nav-link"
+            >Categories <i class="bi bi-caret-down"></i
+          ></a>
+        </li>
+        <div class="collapse" id="collapse">
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a href="#" class="nav-link">Smart Phones</a>
+            </li>
+            <li class="nav-item"><a href="#" class="nav-link">Tablets</a></li>
+            <li class="nav-item">
+              <a href="#" class="nav-link">Smart Watches</a>
+            </li>
+            <li class="nav-item"><a href="#" class="nav-link">Laptops</a></li>
+          </ul>
+        </div>
+        <li class="nav-item">
+          <a href="index.html" class="nav-link">About</a>
+        </li>
+        <li class="nav-item"><a href="index.html" class="nav-link">Blog</a></li>
+        <li class="nav-item">
+          <a href="index.html" class="nav-link">Contact</a>
+        </li>
+      </ul>
+
+      <!-- concel menu start -->
+      <div class="iconConcel"><i class="bi bi-x-lg"></i></div>
+      <!-- concel menu end  -->
+    </div>
+    <!-- nav media end  -->
+
+    <!-- main start  -->
+    <main>
+      <!-- contianer hr start  -->
+      <div class="containerHr">
+        <div class="container">
+          <div class="contentHr">
+            <a href="../index.html" class="nav-link"
+              ><i class="bi bi-house-door-fill"></i
+            ></a>
+            <i class="bi bi-arrow-right"></i>
+            <a href="" class="nav-link">Product</a>
+            <i class="bi bi-arrow-right"></i>
+            <a href="" class="nav-link">Tablets</a>
+            <i class="bi bi-arrow-right"></i>
+            <div class="contentp">Chrome Watch</div>
+          </div>
+        </div>
+      </div>
+      <!-- contianer hr end  -->
+
+      <div class="containerProductDetail">
+        <!-- container quick view start  -->
+        <div
+          class="containerQuickView itemDetail"
+          style="position: relative"
+          data-id="1"
+          data-price="399"
+          data-hasHoverImg="true"
+        >
+          <div class="container">
+            <div class="imgQuickView">
+              <div class="quickViewSlider">
+                <i class="bi bi-arrow-left-short left btnClickSlider"></i>
+                <i class="bi bi-arrow-right-short right btnClickSlider"></i>
+              </div>
+              <div class="imgQuickViewGrid">
+                <img
+                  src="https://xtratheme.com/elementor/gadgets/wp-content/uploads/sites/108/2021/10/watch-1-1.png"
+                  alt=""
+                />
+                <img
+                  src="https://xtratheme.com/elementor/gadgets/wp-content/uploads/sites/108/2021/10/gold-watch-1.png"
+                  alt=""
+                />
+              </div>
+              <div class="containerImgclick">
+                <div class="imgclick">
+                  <button class="imgClickSlider active">
+                    <img
+                      src="https://xtratheme.com/elementor/gadgets/wp-content/uploads/sites/108/2021/10/watch-1-1.png"
+                      alt=""
+                    />
+                  </button>
+                  <button class="imgClickSlider">
+                    <img
+                      src="https://xtratheme.com/elementor/gadgets/wp-content/uploads/sites/108/2021/10/gold-watch-1.png"
+                      alt=""
+                    />
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="quickViewConetent">
+              <h2 class="quickViewTitle">Chrome Watch</h2>
+              <div class="containerRating">
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star"></i>
+                <h6>(1 customer review)</h6>
+
+                <h4 class="quickViewPrice">$399.00</h4>
+                <p>
+                  Pellentesque habitant morbi tristique senectus et netus et
+                  malesuada fames ac turpis egestas. Vestibulum tortor quam,
+                  feugiat vitae, ultricies eget, tempor sit amet, ante. Donec eu
+                  libero sit amet quam egestas semper. Aenean ultricies mi vitae
+                  est. Mauris placerat eleifend leo.
+                </p>
+
+                <div class="quickViewQuantity">
+                  <button
+                    class="btn btn-outline-primary rounded-3"
+                    id="decrease"
+                  >
+                    -
+                  </button>
+                  <button class="btn rounded-3 quantity">1</button>
+                  <button
+                    class="btn btn-outline-primary rounded-3"
+                    id="increase"
+                  >
+                    +
+                  </button>
+                </div>
+
+                <div class="quickViewAddcart">
+                  <button class="addToCart quickViewAdd">
+                    <i class="bi bi-cart3"></i> Add to cart
+                  </button>
+                  <div class="quickViewHover">
+                    <div class="contentHoverView">
+                      <i class="bi bi-heart addWishlist"></i>
+                      <button>Add to wishlist</button>
+                    </div>
+                    <div class="contentHoverView">
+                      <i class="bi bi-shuffle addCompare"></i>
+                      <button>Add to wishlist</button>
+                    </div>
+                  </div>
+                </div>
+                <div class="peopleAdded my-3 p-4 bg-light rounded-3">
+                  <i class="bi bi-cart3"></i> 7 people have added this product
+                  to their cart
+                </div>
+                <div
+                  class="hr bg-secondary my-3"
+                  style="width: 100%; height: 1px"
+                ></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- container quick view end  -->
+      </div>
+
+      <div class="containerDescribtions">
+        <div class="container">
+          <div class="tab_describtion justify-content-lg-center justify-content-start ">
+            <button class="btnTab active">Description</button>
+            <button class="btnTab">Information</button>
+            <button class="btnTab">Reviews</button>
+            <button class="btnTab">Size Guide</button>
+            <button class="btnTab">FAQ</button>
+            <button class="btnTab">Shipping & Returns</button>
+          </div>
+          <div class="containerDescribtion active">
+            <h2>Your Personal Assistant</h2>
+            <p>
+              Welcome to the next generation of assistance with our Future
+              Helper Robot. Engineered with cutting-edge artificial
+              intelligence, this robotic companion serves as your personal
+              assistant, seamlessly integrating into your daily routine to
+              enhance productivity and convenience. Whether you need help with
+              scheduling, organization, or simply a friendly chat, our Future
+              Helper Robot is always at your service, learning from your
+              preferences and adapting to your needs over time.
+            </p>
+            <h2>Effortless Household Management</h2>
+              <p>Say goodbye to mundane chores and hello to newfound freedom with our Future Helper Robot. Equipped with nimble mobility and dexterous manipulators, it effortlessly navigates your home, tackling household tasks with efficiency and precision. From cleaning and tidying to managing smart home devices and even assisting with meal preparation, this robot revolutionizes the way you maintain your living space, leaving you with more time to focus on what truly matters.</p>
+  
+              <h2>Entertainment Hub of Tomorrow</h2>
+              <p>But our Future Helper Robot is more than just a practical assistant—it’s also a gateway to endless entertainment and enrichment. With its intuitive interface and seamless connectivity, it transforms into your personal entertainment hub, streaming music, news, and immersive virtual reality experiences at your command. Whether you’re unwinding after a long day or seeking inspiration for your next adventure, this robot brings entertainment to life in ways you never thought possible.</p>
+  
+              <p>Experience the future today with our Future Helper Robot. Embrace a world where technology works for you, empowering you to achieve more, live better, and unlock the full potential of tomorrow.</p>
+          </div>
+
+          <div class="containerDescribtion">
+            <h4>Additional information</h4>
+            <div class="hr"></div>
+            <table class="table table-hover">
+              <tbody>
+                <tr>
+                  <td>Weight</td>
+                  <td>20 kg</td>
+                </tr>
+                <tr>
+                  <td>Dimensions</td>
+                  <td>26 × 29 × 45 cm</td>
+                </tr>
+                <tr>
+                  <td>Product year</td>
+                  <td>2024</td>
+                </tr>
+                <tr>
+                  <td>Product manual</td>
+                  <td>Included in the package</td>
+                </tr>
+                <tr>
+                  <td>Refundable</td>
+                  <td>Up to 14 days</td>
+                </tr>
+
+              </tbody>
+            </table>
+          </div>
+          <div class="containerDescribtion">
+            <form>
+              <label for="message">Your review *</label><br>
+              <textarea class="form-control" name="message" id="message" required></textarea>
+
+              <div class="row">
+                <div class="col-6 my-3">
+                  <label for="name">Name *</label>
+                  <input type="text" class="form-control" id="name" name="name" required>
+                </div>
+                <div class="col-6 my-3">
+                  <label for="email">Email *</label>
+                  <input type="email" id="email" name="email" class="form-control" required>
+                </div>
+              </div>
+
+              <div class="d-flex justify-content-end">
+                <button type="submit" class="btn btn-primary">Submit</button>
+              </div>
+            </form>
+          </div>
+
+          <div class="containerDescribtion">
+            <table class="table table-hover">
+              <thead>
+                <tr>
+                  <th>Size</th>
+                  <th>USA</th>
+                  <th>Europe</th>
+                  <th>Others</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="fw-bold">XS</td>
+                  <td>28-30</td>
+                  <td>27-29</td>
+                  <td>34-36</td>
+                </tr>
+                <tr>
+                  <td class="fw-bold">S</td>
+                  <td>28-30</td>
+                  <td>27-29</td>
+                  <td>34-36</td>
+                </tr>
+                <tr>
+                  <td class="fw-bold">M</td>
+                  <td>28-30</td>
+                  <td>27-29</td>
+                  <td>34-36</td>
+                </tr>
+                <tr>
+                  <td class="fw-bold">L</td>
+                  <td>28-30</td>
+                  <td>27-29</td>
+                  <td>34-36</td>
+                </tr>
+                <tr>
+                  <td class="fw-bold">XL</td>
+                  <td>28-30</td>
+                  <td>27-29</td>
+                  <td>34-36</td>
+                </tr>
+                <tr>
+                  <td class="fw-bold">XXL</td>
+                  <td>28-30</td>
+                  <td>27-29</td>
+                  <td>34-36</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="containerDescribtion">
+            <h2 class="fw-bold mb-5">FAQ</h2>
+            <div class="containerFAQ">
+              <div class="containerImgFAQ">
+                <img src="https://xtratheme.com/wp-content/uploads/2024/04/faq.jpg" class="rounded-3" alt="imgFAQ">
+              </div>
+
+              <div class="containerRightFAQ">
+                <ul>
+                  <li class="mb-4"><h4 class="fw-bold">What payment methods do you accept?</h4></li>
+                  <p>We accept various payment methods, including credit/debit cards, PayPal, and bank transfers for your convenience.</p>
+                  <li class="mb-4"><h4 class="fw-bold">Do you offer international shipping?</h4></li>
+                  <p>Yes, we offer international shipping to many countries. Please check our shipping information page for details on available destinations and shipping rates.</p>
+                  <li class="mb-4"><h4 class="fw-bold">How can I track my order?</h4></li>
+                  <p>Once your order is shipped, you will receive a tracking number via email. You can use this number to track your package's delivery status on our website or through the courier's tracking portal.</p>
+                  <li class="mb-4"><h4 class="fw-bold">What is your return policy?</h4></li>
+                  <p>We offer a hassle-free return policy. If you're not satisfied with your purchase for any reason, you can return it within 30 days for a full refund or exchange. Please refer to our returns page for detailed instructions.</p>
+                  <li class="mb-4"><h4 class="fw-bold">Are your products covered by a warranty?</h4></li>
+                  <p>Yes, most of our products come with a manufacturer's warranty against defects in materials and workmanship. The duration and terms of the warranty vary by product, so please check the product</p>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="containerDescribtion">
+            <h2>Shipping & Delivery</h2>
+            <p>All estimated shipping times are in addition to fulfillment times, We offer a next working day delivery for orders placed before 6:30 p.m. Monday to Friday. Orders placed after this will be delivered within two working days. This excludes Saturday, Sunday and holidays. Appointed is not responsible for any customs/duties related to international orders. We are unable to calculate charges prior to your order being delivered, and recommend checking with your local customs office for more information. Shipping fees will not be refunded if you refuse these charges.</p>
+            <h2>Returns & Refunds</h2>
+            <p>We have a 14-day return policy, which means you have 14 days after receiving your item to request a return, To be eligible for a return, your item must be in the same condition that you received it, unused, and in its original packaging. You’ll also need the order confirmation, order number, or proof of purchase. We will notify you once we’ve received and inspected your return, and let you know if the refund was approved or not. If approved, you’ll be automatically refunded on your original payment method. Please remember it can take some time for your bank or credit card company to process and post the refund too.</p>
+          </div>
+
+
+
+          </div>
+        </div>
+      </div>
+    </main>
+    <!-- main end  -->
+
+    <!-- container scrollTo start  -->
+    <div class="containerSrollTo">
+      <i class="bi bi-caret-up-fill"></i><i class="bi bi-caret-up-fill"></i>
+    </div>
+    <!-- container scrollTo end  -->
+
+    <!-- footer start  -->
+    <footer class="footer">
+      <div class="container">
+        <div class="containerNewLetter container">
+          <div class="newLetterLeft">
+            <h2>Our <span>Newsletter</span></h2>
+            <p>Get updates by subscribe our weekly newsletter</p>
+          </div>
+          <div class="rightNewLetter">
+            <form>
+              <input
+                type="email"
+                class="form-control"
+                placeholder="Enter Your Email..."
+                required
+              />
+              <button type="submit" class="btn btn-primary">Subscribe</button>
+            </form>
+          </div>
+        </div>
+
+        <div class="containerGridFooter">
+          <div class="containerContentFooter">
+            <div class="containerTitleFooter mb-4">
+              <img
+                src="https://xtratheme.com/elementor/gadgets/wp-content/uploads/sites/108/2023/05/logo-footer.png"
+                alt=""
+              />
+            </div>
+
+            <div class="ContentFooter">
+              <h5 class="mb-3">Our Address:</h5>
+              <h5 class="fw-bold mb-3">No. 869 General Trade Center,</h5>
+              <h5 class="fw-bold mb-3">California, USA</h5>
+              <h5 class="mb-3">24/7 Free Call:</h5>
+              <h5 class="fw-bold mb-3">+1 (800) 333 456California, USA</h5>
+            </div>
+          </div>
+
+          <div class="containerContentFooter">
+            <div class="containerTitleFooter">
+              <h4>Useful Links</h4>
+            </div>
+            <ul class="navbar-nav">
+              <li class="nav-item">
+                <a href="#" class="nav-link"
+                  ><i class="bi bi-caret-right"></i> Our Shop</a
+                >
+              </li>
+              <li class="nav-item">
+                <a href="#" class="nav-link"
+                  ><i class="bi bi-caret-right"></i> Services</a
+                >
+              </li>
+              <li class="nav-item">
+                <a href="#" class="nav-link"
+                  ><i class="bi bi-caret-right"></i> News</a
+                >
+              </li>
+              <li class="nav-item">
+                <a href="#" class="nav-link"
+                  ><i class="bi bi-caret-right"></i> Contact</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div class="containerContentFooter">
+            <div class="containerTitleFooter">
+              <h4>Support</h4>
+            </div>
+            <ul class="navbar-nav">
+              <li class="nav-item">
+                <a href="#" class="nav-link"
+                  ><i class="bi bi-caret-right"></i> FAQs</a
+                >
+              </li>
+              <li class="nav-item">
+                <a href="#" class="nav-link"
+                  ><i class="bi bi-caret-right"></i> Refund</a
+                >
+              </li>
+              <li class="nav-item">
+                <a href="#" class="nav-link"
+                  ><i class="bi bi-caret-right"></i> Privacy Policy</a
+                >
+              </li>
+              <li class="nav-item">
+                <a href="#" class="nav-link"
+                  ><i class="bi bi-caret-right"></i> Report</a
+                >
+              </li>
+              <li class="nav-item">
+                <a href="#" class="nav-link"
+                  ><i class="bi bi-caret-right"></i> DMCA</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div class="containerContentFooter">
+            <div class="containerTitleFooter">
+              <h4>Information</h4>
+            </div>
+            <ul class="navbar-nav">
+              <li class="nav-item">
+                <a href="#" class="nav-link"
+                  ><i class="bi bi-caret-right"></i> About Us</a
+                >
+              </li>
+              <li class="nav-item">
+                <a href="#" class="nav-link"
+                  ><i class="bi bi-caret-right"></i> Our Services</a
+                >
+              </li>
+              <li class="nav-item">
+                <a href="#" class="nav-link"
+                  ><i class="bi bi-caret-right"></i> Pricing Plan</a
+                >
+              </li>
+              <li class="nav-item">
+                <a href="#" class="nav-link"
+                  ><i class="bi bi-caret-right"></i> Vendor Shop</a
+                >
+              </li>
+              <li class="nav-item">
+                <a href="#" class="nav-link"
+                  ><i class="bi bi-caret-right"></i> Affiliate</a
+                >
+              </li>
+              <li class="nav-item">
+                <a href="#" class="nav-link"
+                  ><i class="bi bi-caret-right"></i> Stores</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div class="containerContentFooter">
+            <div class="containerTitleFooter">
+              <h4>Services</h4>
+            </div>
+            <ul class="navbar-nav">
+              <li class="nav-item">
+                <a href="#" class="nav-link"
+                  ><i class="bi bi-caret-right"></i> Products</a
+                >
+              </li>
+              <li class="nav-item">
+                <a href="#" class="nav-link"
+                  ><i class="bi bi-caret-right"></i> Payment</a
+                >
+              </li>
+              <li class="nav-item">
+                <a href="#" class="nav-link"
+                  ><i class="bi bi-caret-right"></i> Discount</a
+                >
+              </li>
+              <li class="nav-item">
+                <a href="#" class="nav-link"
+                  ><i class="bi bi-caret-right"></i> Promotional</a
+                >
+              </li>
+              <li class="nav-item">
+                <a href="#" class="nav-link"
+                  ><i class="bi bi-caret-right"></i> Gifts</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <div class="containerCopyRight">
+      <div class="container">
+        <div class="copyRightLeft">
+          <h6>Vong Sokpheak Gadgets Shop © 2025 All Rights Reserved.</h6>
+        </div>
+        <div class="copyRightright">
+          <img
+            src="https://xtratheme.com/elementor/gadgets/wp-content/uploads/sites/108/2023/05/payment.png"
+            alt=""
+          />
+        </div>
+      </div>
+    </div>
+    <!-- footer end  -->
+
+    <!-- container menu media start -->
+    <div class="containerMenuMedia">
+      <a href="../index.html"><i class="bi bi-house"></i> Home</a>
+      <a href="cart.html"><i class="bi bi-cart3"></i> Shopping Cart</a>
+      <a href="#"><i class="bi bi-telephone-fill"></i> Call Us</a>
+      <a href="wishlist.html" class="active"
+        ><i class="bi bi-heart"></i> Wishlist</a
+      >
+    </div>
+    <!-- container menu media end -->
+
+    <!-- menu js  -->
+    <script src="../js/menu.js"></script>
+
+    <!-- onScrollHideHeader js  -->
+    <script src="../js/onScrollHideHeader.js"></script>
+
+    <!-- scroll to js  -->
+    <script src="../js/scrollTo.js"></script>
+
+    <!-- slider img js  -->
+    <script src="../js/sliderImg.js"></script>
+
+    <!-- products detail js -->
+    <script type="module" src="../js/productDetail.js"></script>
+
+    <!-- tab describtion js  -->
+     <script src="../js/tabBtnJs.js"></script>
+
+  </body>
+</html>
